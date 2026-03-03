@@ -1,5 +1,6 @@
 import pyalex
 import time
+import math
 import config
 
 pyalex.config.api_key = config.api_key
@@ -24,7 +25,9 @@ def get_all_works(fields=None, batch_callback=None):
     total_processed = 0
     start_time = time.time()
 
-    total = query.count() // 200
+    total = math.ceil(query.count() / 200)
+
+    print(f"Всего {total} страниц")
     
     try:
         for i, page in enumerate(pager):
