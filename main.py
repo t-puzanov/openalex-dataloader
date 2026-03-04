@@ -63,4 +63,4 @@ if __name__ == "__main__":
         fields=config.fields
     )):
         work_id = work["id"].lstrip("https://openalex.org/")
-        save_to_jsonl(work, f"out/work_{i}.jsonl")
+        save_to_jsonl(work, f"out/work_{work_id}.jsonl")
