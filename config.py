@@ -17,7 +17,7 @@ fields = [
     "cited_by_count", "referenced_works", "referenced_works_count", 
     "awards", "fwci", "funders",
     "is_paratext", "is_retracted",
-    "language"
+    "language", "locations"
 ]
 
 output_file_path = "./out/data.jsonl"
