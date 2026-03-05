@@ -11,9 +11,13 @@ filter_config = {
 }
 
 fields = [
-    "id", "doi", "title", "publication_date", 
-    "cited_by_count", "topics", "referenced_works", 
-    "referenced_works_count", "awards", "fwci", "funders"
+    "id", "doi", "title", "abstract_inverted_index", 
+    "publication_date", "cited_by_percentile_year", "counts_by_year", 
+    "concepts", "keywords", "topics", 
+    "cited_by_count", "referenced_works", "referenced_works_count", 
+    "awards", "fwci", "funders",
+    "is_paratext", "is_retracted",
+    "language"
 ]
 
 output_file_path = "./out/data.jsonl"
