@@ -11,7 +11,9 @@ filter_config = {
 }
 
 fields = [
-    "id", "doi", "title", "publication_year", 
+    "id", "doi", "title", "publication_date", 
     "cited_by_count", "topics", "referenced_works", 
     "referenced_works_count", "awards", "fwci", "funders"
 ]
+
+output_file_path = "./out/data.jsonl"

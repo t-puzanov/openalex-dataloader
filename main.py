@@ -1,6 +1,7 @@
 import pyalex
 import time
 import math
+import json
 import config
 
 pyalex.config.api_key = config.api_key
@@ -51,16 +52,12 @@ def get_all_works(fields=None, batch_callback=None):
         raise
 
 
-def save_to_jsonl(work, output_file="works.jsonl"):
-    import json
-    with open(output_file, "w", encoding="utf-8") as f:
-        f.write(json.dumps(work) + "\n")
-        f.close()
-
-
 if __name__ == "__main__":
+    f = open(config.output_file_path, "w", encoding="utf-8")
+    
     for i, work in enumerate(get_all_works(
         fields=config.fields
     )):
-        work_id = work["id"].lstrip("https://openalex.org/")
-        save_to_jsonl(work, f"out/work_{work_id}.jsonl")
+        f.write(json.dumps(work) + "\n")
+    
+    f.close()
